@@ -1,0 +1,19 @@
+{
+  "name": "chinese-parents-web",
+  "version": "1.0.0",
+  "description": "中国式父母分析框架 - 微信可用的聊天界面",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "openai": "^6.38.0"
+  }
+}
